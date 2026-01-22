@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DIBS - Your AI Reflection",
+  "description": "A deeply personal AI companion designed to reflect your mindset and personality. Built with Apple-inspired design and persistent memory.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
